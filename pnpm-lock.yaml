@@ -214,8 +214,8 @@ importers:
         specifier: 'catalog:'
         version: 5.1.2(vitest@5.1.2)
       knip:
-        specifier: 6.53.0
-        version: 6.53.0
+        specifier: 6.54.0
+        version: 6.54.0
       tsd:
         specifier: 0.33.0
         version: 0.33.0
@@ -1513,8 +1513,8 @@ packages:
   function-bind@1.1.2:
     resolution: {integrity: sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA==}
 
-  get-tsconfig@4.14.3:
-    resolution: {integrity: sha512-++QEw4DIY7WGoukz+/+A/8dGYPT9l9yIadnmSgZ8Rjr3YVSVDipQSO9CdnJo9ePqFqUUqh+wk9uIaoiAwsiPkA==}
+  get-tsconfig@4.14.6:
+    resolution: {integrity: sha512-rAoS+bjL3OtXp9TsB5FQZc3qPh01/82Ymqn1/VQUvtp5f+rKIfxyKLm9ZcT5/lj5j1VAndqJUzMdxjjXe7GC+A==}
 
   glob-parent@5.1.2:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
@@ -1631,8 +1631,8 @@ packages:
     resolution: {integrity: sha512-dcS1ul+9tmeD95T+x28/ehLgd9mENa3LsvDTtzm3vyBEO7RPptvAD+t44WVXaUjTBRcrpFeFlC8WCruUR456hw==}
     engines: {node: '>=0.10.0'}
 
-  knip@6.53.0:
-    resolution: {integrity: sha512-wCShzCQnYAH6Xdpbv8KZfMxTla4E3MbsUUrAPQ7uRuA8FOSklbj6REjfuyrBwNM19W3MxuEh8WiIQZ4Jl2sylg==}
+  knip@6.54.0:
+    resolution: {integrity: sha512-RRTgdAqE2ejZCX/6MnYhL6Id/orW4ZFPawukRbO6NKcuTyxBWnw2t8JOX2PfIhf+N2cBOGlMmochxVLJl1GMlg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
 
@@ -3177,7 +3177,7 @@ snapshots:
 
   function-bind@1.1.2: {}
 
-  get-tsconfig@4.14.3:
+  get-tsconfig@4.14.6:
     dependencies:
       resolve-pkg-maps: 1.0.0
 
@@ -3271,10 +3271,10 @@ snapshots:
 
   kind-of@6.0.3: {}
 
-  knip@6.53.0:
+  knip@6.54.0:
     dependencies:
       formatly: 0.12.3
-      get-tsconfig: 4.14.3
+      get-tsconfig: 4.14.6
       globster: 1.0.1
       jiti: 2.7.0
       oxc-parser: 0.161.0
