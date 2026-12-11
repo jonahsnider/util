@@ -39,7 +39,7 @@
 	},
 	"devDependencies": {
 		"@microsoft/api-extractor": "7.61.0",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"@vitest/coverage-v8": "catalog:",
 		"@vitest/ui": "catalog:",
 		"knip": "6.55.0",
